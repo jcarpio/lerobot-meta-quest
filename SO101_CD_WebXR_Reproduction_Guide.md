@@ -85,6 +85,10 @@ For a full acceptance run, move **two consecutive discs** through the same layou
 
 ## 5. Video evidence
 
+![Quest 3 capture showing the SO-101 above a disc on the green output tower, with the blue input tower and simulated Mac mini behind it](SO101_CD_Quest3_Frame_00m16s.png)
+
+*Figure 1. Cropped frame from the Quest 3 recording at approximately 00:16.4. The SO-101 is poised over the disc on the green output tower. The blue input tower and the Mac mini's slot are visible.*
+
 [Headset execution recording](https://chatgpt.com/library?file_id=libfile_24fa0ccf38548191b3c108833c3c2b2a&account_id=personal) · 51.15 seconds · 848 × 480 · H.264 video with an AAC audio stream.
 
 I inspected sampled frames from the user-supplied recording. The scene and controller-driven arm movement are visible throughout. The following windows are approximate.
