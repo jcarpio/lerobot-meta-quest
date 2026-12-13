@@ -1,0 +1,4 @@
+# Input requirements from the verified Mac invocation; not a complete lockfile.
+teleop-xr[ik]==1.3.5
+pyroki @ git+https://github.com/chungmin99/pyroki.git
+ballpark @ git+https://github.com/chungmin99/ballpark.git

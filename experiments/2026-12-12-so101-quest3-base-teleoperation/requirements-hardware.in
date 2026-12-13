@@ -1,0 +1,3 @@
+-r requirements-preview.in
+lerobot[feetech]==0.7.1
+rustypot==1.16.0
